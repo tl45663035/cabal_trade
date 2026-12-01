@@ -1233,7 +1233,17 @@ def read_balance_from(image, tesseract=True):
         # '279,690,511' reads '279,690,51'. Tesseract reads it, with stray
         # marks from the coin icon, so only one fully comma-grouped number
         # in its read is taken.
-        value = _grouped_balance(read_line(image, box))
+        # Tesseract's read is taken only when Paddle's digits are it with at
+        # most one digit dropped. 2026-12-01: '4 062,033,100' grouped as
+        # 62,033,100 (the space split the lead group off) and the balance
+        # booked 4B short; '4009,039,040' (a missed first comma) did not
+        # group at all and the Inventory read as shut.
+        line = read_line(image, box)
+        value = None
+        for found in (_grouped_balance(line), _missed_comma_balance(line)):
+            if found is not None and _agrees(found, seen):
+                value = found
+                break
     if value is None or value < MIN_PLAUSIBLE_BALANCE:
         return None
     return value
@@ -1241,8 +1251,25 @@ def read_balance_from(image, tesseract=True):
 
 def _grouped_balance(text):
     found = re.findall(r"(?<![0-9,])[0-9]{1,3}(?:,[0-9]{3})+(?![0-9,])",
-                       re.sub(r"(?<=\d)[.,]+(?=\d)", ",", text or ""))
+                       re.sub(r"(?<=\d)[.,\s]+(?=\d)", ",", text or ""))
     return int(found[0].replace(",", "")) if len(found) == 1 else None
+
+
+def _missed_comma_balance(text):
+    found = re.findall(r"(?<![0-9,])[0-9]{4}(?:,[0-9]{3})+(?![0-9,])",
+                       re.sub(r"(?<=\d)[.,\s]+(?=\d)", ",", text or ""))
+    return int(found[0].replace(",", "")) if len(found) == 1 else None
+
+
+def _agrees(value, other):
+    digits = str(value)
+    label = re.search(_ALZ_WORD, other or "", flags=re.IGNORECASE)
+    theirs = re.sub(r"[^0-9]", "", (other or "")[:label.start()]
+                    if label else other or "")
+    if len(theirs) not in (len(digits), len(digits) - 1):
+        return False
+    rest = iter(digits)
+    return all(ch in rest for ch in theirs)
 
 
 def undercut(price, by=None):
