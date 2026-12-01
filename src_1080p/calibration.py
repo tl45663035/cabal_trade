@@ -1240,7 +1240,10 @@ def read_balance_from(image, tesseract=True):
         # group at all and the Inventory read as shut.
         line = read_line(image, box)
         value = None
-        for found in (_grouped_balance(line), _missed_comma_balance(line)):
+        # 06:52: '4,199889,501' and '4199889501' (no commas at all), the
+        # same digits, and nothing grouped: the number before the label.
+        for found in (_grouped_balance(line), _missed_comma_balance(line),
+                      _labelled_balance(line)):
             if found is not None and _agrees(found, seen):
                 value = found
                 break
@@ -1259,6 +1262,16 @@ def _missed_comma_balance(text):
     found = re.findall(r"(?<![0-9,])[0-9]{4}(?:,[0-9]{3})+(?![0-9,])",
                        re.sub(r"(?<=\d)[.,\s]+(?=\d)", ",", text or ""))
     return int(found[0].replace(",", "")) if len(found) == 1 else None
+
+
+def _labelled_balance(text):
+    label = re.search(_ALZ_WORD, text or "", flags=re.IGNORECASE)
+    if not label:
+        return None
+    run = re.search(r"[0-9][0-9.,\s]*[0-9]\s*$", text[:label.start()])
+    if not run:
+        return None
+    return int(re.sub(r"[^0-9]", "", run.group(0)))
 
 
 def _agrees(value, other):
