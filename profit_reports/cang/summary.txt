@@ -43,13 +43,13 @@ Sat 2026-11-28              7.02h   24.00h  392.92M   55.97M    4.60B    4.21B  
 Sun 2026-11-29             10.74h   24.00h  264.19M   24.60M    4.26B    3.99B   8.93K    6.2%
 Mon 2026-11-30              6.92h   24.00h  379.78M   54.90M    9.49B    9.11B  19.87K    4.0%
 Tue 2026-12-01              8.95h   24.00h  239.82M   26.80M    8.25B    8.01B  15.69K    2.9%
-Wed 2026-12-02 (so far)     0.15h    0.91h   42.18M  286.25M  162.00M  119.82M     276   26.0%
+Wed 2026-12-02 (so far)     0.15h    0.92h   42.18M  280.66M  162.00M  119.82M     276   26.0%
 ==============================================================================================
-7 DAYS                     48.24h  144.91h    1.64B   34.10M   38.20B   36.55B  77.79K    4.3%
+7 DAYS                     48.24h  144.92h    1.64B   34.10M   38.20B   36.55B  77.79K    4.3%
 incl. special row losses                          0                 0        0       0      --
 
 
-PROFIT SUMMARY -- sold since 2026-12-02 00:00 Central (as of 00:54 Central)
+PROFIT SUMMARY -- sold since 2026-12-02 00:00 Central (as of 00:55 Central)
 
 item                    profit  revenue     cost  units  bought/u   sold/u  margin
 ----------------------------------------------------------------------------------
@@ -73,7 +73,7 @@ item  profit  bought  bought/u  listed/u  held
   nothing bought for stock up yet.
 
 
-ROWS -- 2026-12-02_004544_relist.log, board after pass 1 (live)
+ROWS -- 2026-12-02_004544_relist.log, board after pass 1
                                               qty  bought/u  listed/u    margin     price  row cost    profit
     1  Force Gem Package                       x1   162.50M   162.50M        +0   162.50M   162.50M         0
     2  Siena's Unbinding Stone                 x1    65.00M    90.00M   +25.00M    90.00M    65.00M    25.00M
@@ -88,11 +88,44 @@ ROWS -- 2026-12-02_004544_relist.log, board after pass 1 (live)
    11  Upgrade Core (Ultimate                x250   300.00K   334.92K   +34.92K    83.73M    75.00M     8.73M
    12  Upgrade Core (Ultimate                 x23   300.00K   334.92K   +34.92K     7.70M     6.90M   803.18K
    13  Force Core(Highest                    x120   258.00K   263.00K    +5.00K    31.56M    30.96M   599.52K
+    balance now 2.51B
+  0.01 minute(s) are up after pass 1
+1 pass(es), 12 relisted, 18 empty, 0 skipped in 399s (33216 ms a row)
+PROFIT THIS RUN -- each sale against its row's cost: what this run bought at what it paid, stock it started with at the start-up market price; unsold lots at the price they were bought against
+  item                              profit   units  margin        revenue           cost
+       Epic Booster (Highest)        -1.25M       2   -1.6%     80.00M                                 81.25M
+       Force Core(High               41.60M     219   65.5%     63.50M                                 21.90M
+       Upgrade Core (Ultimate         1.75M      50   10.4%     16.75M                                 15.00M
+       Force Core (Ultimate              77.19K       5    4.4%      1.75M                              1.67M
+  ------------------------------------------------------------------------------------
+       SOLD                          42.18M     276   26.0%    162.00M                                119.82M
+  bought this run and still unsold, taken as sold at the price each lot was bought against:
+    epicboosterhighest                 2 core(s)      81.25M Alz paid            +0
+    forcecorehighest                 270 core(s)      69.66M Alz paid    +1.35M
+  ------------------------------------------------------------------------------------
+  RUN CLOSED                    43.53M   (42.18M realised, +1.35M assumed)
+  started 00:45:44, ended 00:54:45, ran for 9m 0s
+##############################################################################################
+##########  ##########  ##      ##  ##########    ########  ##      ##  ##########  ########  
+##########  ##########  ##      ##  ##########    ########  ##      ##  ##########  ########  
+##              ##      ####    ##      ##      ##          ##      ##  ##          ##      ##
+##              ##      ####    ##      ##      ##          ##      ##  ##          ##      ##
+##              ##      ##  ##  ##      ##      ##          ##      ##  ##          ##      ##
+##              ##      ##  ##  ##      ##      ##          ##      ##  ##          ##      ##
+########        ##      ##  ##  ##      ##        ######    ##########  ########    ##      ##
+########        ##      ##  ##  ##      ##        ######    ##########  ########    ##      ##
+##              ##      ##    ####      ##              ##  ##      ##  ##          ##      ##
+##              ##      ##    ####      ##              ##  ##      ##  ##          ##      ##
+##              ##      ##      ##      ##              ##  ##      ##  ##          ##      ##
+##              ##      ##      ##      ##              ##  ##      ##  ##          ##      ##
+##          ##########  ##      ##  ##########  ########    ##      ##  ##########  ########  
+##          ##########  ##      ##  ##########  ########    ##      ##  ##########  ########  
+##############################################################################################
        stock at its listed price                                                                      699.61M
-       Alz, latest balance line                                                                         2.42B
+       Alz, latest balance line                                                                         2.51B
        Cash at the voucher price                                                                      227.50M
        gems at the voucher price                                                                       15.44M
-       NET WORTH                                                                                        3.37B
+       NET WORTH                                                                                        3.45B
 
 
 MARKET -- 2026-12-02_004544_relist.log, pass 1, log last written 00:54 Central
