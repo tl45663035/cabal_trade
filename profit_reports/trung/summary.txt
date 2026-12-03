@@ -8,13 +8,13 @@ Sat 2026-11-28              0.00h   24.00h         0        0        0       0  
 Sun 2026-11-29              0.00h   24.00h         0        0        0       0      0      --
 Mon 2026-11-30              0.00h   24.00h         0        0        0       0      0      --
 Tue 2026-12-01              0.00h   24.00h         0        0        0       0      0      --
-Wed 2026-12-02 (so far)     1.26h   21.24h    36.31M   28.93M    1.25B   1.21B  2.90K    2.9%
+Wed 2026-12-02 (so far)     1.51h   21.50h    36.23M   24.00M    1.26B   1.22B  2.92K    2.9%
 =============================================================================================
-7 DAYS                      1.26h  165.24h    36.31M   28.93M    1.25B   1.21B  2.90K    2.9%
-incl. special row losses                    -321.35K            54.45M  54.77M    110   -0.6%
+7 DAYS                      1.51h  165.50h    36.23M   24.00M    1.26B   1.22B  2.92K    2.9%
+incl. special row losses                    -398.25K            64.25M  64.64M    130   -0.6%
 
 
-PROFIT SUMMARY -- sold since 2026-12-02 00:00 Central (as of 21:14 Central)
+PROFIT SUMMARY -- sold since 2026-12-02 00:00 Central (as of 21:29 Central)
 
 item                      profit  revenue     cost  units  bought/u   sold/u  margin
 ------------------------------------------------------------------------------------
@@ -25,9 +25,9 @@ forcecoreultimate          2.76M   41.99M   39.22M    116   338.14K  361.96K    
 ------------------------------------------------------------------------------------
 Cores                     16.90M  264.87M  247.98M    962   257.77K  275.34K    6.4%
 Chaos                     19.73M  931.41M  911.67M  1.83K   499.00K  509.80K    2.1%
-Special row (expected)  -321.35K   54.45M   54.77M    110   497.92K  495.00K   -0.6%
+Special row (expected)  -398.25K   64.25M   64.64M    130   497.27K  494.20K   -0.6%
 ====================================================================================
-TOTAL                     36.31M    1.25B    1.21B  2.90K   418.91K  431.44K    2.9%
+TOTAL                     36.23M    1.26B    1.22B  2.92K   419.42K  431.83K    2.9%
 
 
 
@@ -38,31 +38,32 @@ item  profit  bought  bought/u  listed/u  held
   nothing bought for stock up yet.
 
 
-ROWS -- 2026-12-02_184028_run_board.log, board during pass 18 at row 25, read 2026-12-02T19:14:19 (live)
+ROWS -- 2026-12-02_184028_run_board.log, board during pass 24 at row 1, read 2026-12-02T19:29:30 (live)
                                               qty  bought/u  listed/u    margin     price  row cost    profit
-    1  Force Core (Ultimate                   x39   339.11K   349.59K   +10.48K   349.59K    13.23M   408.68K
-    2  Chaos Core                              x8   496.15K   496.15K        +0   496.15K     3.97M         0
-    3  Force Core (Ultimate                  x200   338.14K   349.59K   +11.44K   349.59K    67.63M     2.29M
-    4  Force Core (Ultimate                  x200   338.14K   349.58K   +11.44K   349.58K    67.63M     2.29M
-    5  Upgrade Core (Ultimate                x217   309.09K   334.74K   +25.65K   334.74K    67.07M     5.57M
-    6  Upgrade Core (Ultimate                 x80   309.09K   334.74K   +25.65K   334.74K    24.73M     2.05M
-    7  Upgrade Core (Ultimate                 x53   309.09K   334.74K   +25.65K   334.74K    16.38M     1.36M
+    1  Force Core (Ultimate                   x39   339.11K   349.56K   +10.46K   349.56K    13.23M   407.82K <- here
+    2  Chaos Core                             x12   492.05K   489.70K    -2.34K   489.70K     5.90M   -28.09K
+    3  Force Core (Ultimate                  x200   338.14K   349.57K   +11.43K   349.57K    67.63M     2.29M
+    4  Force Core (Ultimate                  x200   338.14K   349.57K   +11.42K   349.57K    67.63M     2.28M
+    5  Upgrade Core (Ultimate                x217   309.09K   334.73K   +25.64K   334.73K    67.07M     5.56M
+    6  Upgrade Core (Ultimate                 x80   309.09K   334.73K   +25.64K   334.73K    24.73M     2.05M
+    7  Upgrade Core (Ultimate                 x53   309.09K   334.73K   +25.64K   334.73K    16.38M     1.36M
     8  Force Core(High                         x2   212.91K   243.71K   +30.80K   243.71K   425.83K    61.60K
     9  Force Core(Highest                    x167   263.16K   263.16K        +0   263.16K    43.95M         0
-   10  Chaos Core Set X 18                     x1   494.13K   500.49K    +6.36K     9.01M     8.89M   114.53K
-    25  (empty)                                           -          -       -              -               - <- here
-    balance now 1.49B, read 2026-12-02T19:13:40
-       stock at its listed price                                                                      328.04M
-       Alz, latest balance line                                                                         1.49B
+   10  Chaos Core Set X 18                     x1   494.13K   500.50K    +6.37K     9.01M     8.89M   114.64K
+   11  Chaos Core Set                          x1   492.08K   500.49K    +8.41K   120.12M   118.10M     2.02M
+   12  Chaos Core Set                          x1   489.89K   500.49K   +10.60K    34.53M    33.80M   731.47K
+    balance now 1.34B, read 2026-12-02T19:29:03
+       stock at its listed price                                                                      484.59M
+       Alz, latest balance line                                                                         1.34B
        NET WORTH                                                                                        1.82B
 
 
-MARKET -- 2026-12-02_184028_run.log, pass 18, log last written 21:14 Central (live)
+MARKET -- 2026-12-02_184028_run.log, pass 24, log last written 21:29 Central (live)
 
-core                     rows    buy/u   sell/u  margin  margin %  wants  short?
--------------------------------------------------------------------------------------------------------------------
-Force Core(Highest)         1  265.20K  255.56K  -9.65K     -3.8%      0
-Chaos Core                  1  492.05K  500.49K   8.44K      1.7%     10  YES
-Force Core (Ultimate)       3        -        -       -         -      -  holds the most it can want, 3; not priced
-Force Core(High)            1  250.00K  243.71K  -6.29K     -2.6%      0
-Upgrade Core (Ultimate)     3        -        -       -         -      -  holds the most it can want, 3; not priced
+core                     rows    buy/u   sell/u   margin  margin %  wants  short?
+--------------------------------------------------------------------------------------------------------------------
+Force Core(Highest)         1  265.20K  233.33K  -31.87K    -13.7%      0
+Chaos Core                  3  496.15K  500.49K    4.34K      0.9%      0
+Force Core (Ultimate)       3        -        -        -         -      -  holds the most it can want, 3; not priced
+Force Core(High)            1  250.00K  243.71K   -6.29K     -2.6%      0
+Upgrade Core (Ultimate)     3        -        -        -         -      -  holds the most it can want, 3; not priced
