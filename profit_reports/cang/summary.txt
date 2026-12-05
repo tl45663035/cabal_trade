@@ -42,9 +42,9 @@ Tue 2026-12-01              8.95h   24.00h  239.82M   26.80M    8.25B    8.01B  
 Wed 2026-12-02              8.74h   24.00h  198.77M   22.75M    3.84B    3.65B   5.38K    5.2%
 Thu 2026-12-03              9.77h   24.00h  145.31M   14.87M    4.72B    4.57B  11.32K    3.1%
 Fri 2026-12-04             11.39h   24.00h  350.22M   30.76M    4.86B    4.51B  13.74K    7.2%
-Sat 2026-12-05 (so far)     1.21h    3.32h    4.06M    3.35M  111.07M  107.02M     226    3.7%
+Sat 2026-12-05 (so far)     1.21h    3.33h    4.06M    3.34M  111.07M  107.02M     226    3.7%
 ==============================================================================================
-7 DAYS                     57.71h  147.32h    1.58B   27.42M   35.54B   33.95B  75.14K    4.5%
+7 DAYS                     57.71h  147.33h    1.58B   27.41M   35.54B   33.95B  75.14K    4.5%
 incl. special row losses                          0                 0        0       0      --
 
 
@@ -71,35 +71,60 @@ item  profit  bought  bought/u  listed/u  held
   nothing bought for stock up yet.
 
 
-ROWS -- 2026-12-05_031452_relist_board.log, board during pass 1 at row 28, read 2026-12-05T03:19:14 (live)
+ROWS -- 2026-12-05_031452_relist.log, board after pass 1
                                               qty  bought/u  listed/u    margin     price  row cost    profit
-    1  Epic Booster (Highest)                  x4    41.25M    41.25M        +0    41.25M   165.00M         0
+    1  Epic Booster (Highest)                  x4    41.25M    41.25M        +0   165.00M   165.00M         0
     2  Force Gem Package                       x1   165.00M   165.00M        +0   165.00M   165.00M         0
     3  Siena's Unbinding Stone                 x1    66.00M    85.00M   +19.00M    85.00M    66.00M    19.00M
-    4  Upgrade Core (Ultimate                x145   295.00K   327.36K   +32.36K   327.36K    42.77M     4.69M
-    5  Force Core (Ultimate                  x150   333.28K   347.18K   +13.90K   347.18K    49.99M     2.09M
-    6  Force Core (Ultimate                   x25   333.28K   347.18K   +13.90K   347.18K     8.33M   347.50K
-    7  Force Core (Ultimate                   x53   333.28K   347.18K   +13.90K   347.18K    17.66M   736.65K
-    8  Upgrade Core (Ultimate                x162   295.00K   327.36K   +32.36K   327.36K    47.79M     5.24M
+    4  Upgrade Core (Ultimate                x145   295.00K   327.36K   +32.36K    47.47M    42.77M     4.69M
+    5  Force Core (Ultimate                  x150   333.28K   347.18K   +13.90K    52.08M    49.99M     2.09M
+    6  Force Core (Ultimate                   x25   333.28K   347.18K   +13.90K     8.68M     8.33M   347.50K
+    7  Force Core (Ultimate                   x53   333.28K   347.18K   +13.90K    18.40M    17.66M   736.65K
+    8  Upgrade Core (Ultimate                x162   295.00K   327.36K   +32.36K    53.03M    47.79M     5.24M
     9  Chaos Core Set X 219                    x1   495.00K   495.22K      +218   108.45M   108.41M    47.74K
-   10  Upgrade Core (Ultimate                x104   295.00K   327.36K   +32.36K   327.36K    30.68M     3.37M
-   11  Force Core(High                       x180   250.00K   263.87K   +13.87K   263.87K    45.00M     2.50M
-   12  Force Core(High                       x110   253.63K   263.87K   +10.23K   263.87K    27.90M     1.13M
-   13  Force Core(High                        x79   253.63K   263.86K   +10.23K   263.86K    20.04M   808.17K
+   10  Upgrade Core (Ultimate                x104   295.00K   327.36K   +32.36K    34.05M    30.68M     3.37M
+   11  Force Core(High                       x180   250.00K   263.87K   +13.87K    47.50M    45.00M     2.50M
+   12  Force Core(High                       x110   253.63K   263.87K   +10.23K    29.03M    27.90M     1.13M
+   13  Force Core(High                        x79   253.63K   263.86K   +10.23K    20.85M    20.04M   808.17K
    14  Chaos Core Set X 249                    x1   488.88K   495.22K    +6.34K   123.31M   121.73M     1.58M
    15  Chaos Core Set X 189                    x1   488.90K   495.21K    +6.32K    93.60M    92.40M     1.19M
    16  Chaos Core Set X 243                    x1   485.31K   495.21K    +9.91K   120.34M   117.93M     2.41M
    17  Chaos Core Set X 36                     x1   488.16K   495.21K    +7.05K    17.83M    17.57M   253.87K
    18  Chaos Core Set X 18                     x1   489.87K   495.21K    +5.34K     8.91M     8.82M    96.19K
    19  Chaos Core Set X 237                    x1   486.27K   495.21K    +8.94K   117.37M   115.25M     2.12M
-    28  (empty)                                           -          -       -              -               - <- here
-    balance now 3.32B, read 2026-12-05T03:17:39
+    balance now 3.32B
+  0.01 minute(s) are up after pass 1
+1 pass(es), 19 relisted, 9 empty, 0 skipped in 239s (12570 ms a row)
+PROFIT THIS RUN -- each sale against its row's cost: what this run bought at what it paid, stock it started with at the start-up market price; unsold lots at the price they were bought against
+  item                              profit   units  margin        revenue           cost
+       Force Core(High                1.43M     140    3.9%     36.94M                                 35.51M
+  ------------------------------------------------------------------------------------
+       SOLD                           1.43M     140    3.9%     36.94M                                 35.51M
+  ------------------------------------------------------------------------------------
+  RUN CLOSED                     1.43M   (1.43M realised, +0 assumed)
+  started 03:14:52, ended 03:19:33, ran for 4m 41s
+##############################################################################################
+##########  ##########  ##      ##  ##########    ########  ##      ##  ##########  ########  
+##########  ##########  ##      ##  ##########    ########  ##      ##  ##########  ########  
+##              ##      ####    ##      ##      ##          ##      ##  ##          ##      ##
+##              ##      ####    ##      ##      ##          ##      ##  ##          ##      ##
+##              ##      ##  ##  ##      ##      ##          ##      ##  ##          ##      ##
+##              ##      ##  ##  ##      ##      ##          ##      ##  ##          ##      ##
+########        ##      ##  ##  ##      ##        ######    ##########  ########    ##      ##
+########        ##      ##  ##  ##      ##        ######    ##########  ########    ##      ##
+##              ##      ##    ####      ##              ##  ##      ##  ##          ##      ##
+##              ##      ##    ####      ##              ##  ##      ##  ##          ##      ##
+##              ##      ##      ##      ##              ##  ##      ##  ##          ##      ##
+##              ##      ##      ##      ##              ##  ##      ##  ##          ##      ##
+##          ##########  ##      ##  ##########  ########    ##      ##  ##########  ########  
+##          ##########  ##      ##  ##########  ########    ##      ##  ##########  ########  
+##############################################################################################
        stock at its listed price                                                                        1.32B
        Alz, latest balance line                                                                         3.32B
        NET WORTH                                                                                        4.64B
 
 
-MARKET -- 2026-12-05_031452_relist.log, pass 1, log last written 03:19 Central (live)
+MARKET -- 2026-12-05_031452_relist.log, pass 1, log last written 03:19 Central
 
 core                     rows    buy/u   sell/u   margin  margin %  wants  short?
 --------------------------------------------------------------------------------------------------------------------
