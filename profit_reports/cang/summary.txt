@@ -43,9 +43,9 @@ Fri 2026-12-04             11.39h   24.00h  350.22M   30.76M    4.86B   4.51B  1
 Sat 2026-12-05              9.26h   24.00h  218.50M   23.60M    4.91B   4.69B   9.62K    4.5%
 Sun 2026-12-06             11.12h   24.00h  189.55M   17.05M    4.51B   4.32B  12.99K    4.2%
 Mon 2026-12-07             10.21h   24.00h   92.58M    9.07M    4.64B   4.55B   8.27K    2.0%
-Tue 2026-12-08 (so far)     8.17h   16.37h   41.68M    5.10M    2.01B   1.97B   4.52K    2.1%
+Tue 2026-12-08 (so far)     8.17h   16.38h   41.68M    5.10M    2.01B   1.97B   4.52K    2.1%
 =============================================================================================
-7 DAYS                     68.64h  160.37h    1.24B   18.02M   29.50B  28.26B  65.84K    4.2%
+7 DAYS                     68.64h  160.38h    1.24B   18.02M   29.50B  28.26B  65.84K    4.2%
 incl. special row losses                          0                 0       0       0      --
 
 
@@ -77,7 +77,7 @@ item  profit  bought  bought/u  listed/u  held
   nothing bought for stock up yet.
 
 
-ROWS -- 2026-12-08_161752_relist.log, board after pass 1 (live)
+ROWS -- 2026-12-08_161752_relist.log, board after pass 1
                                               qty  bought/u  listed/u    margin     price  row cost    profit
     1  Epic Booster (Highest)                  x3    39.37M    60.00M   +20.63M   180.00M   118.12M    61.88M
     2  Force Gem Package                       x1   157.28M   157.28M        +0   157.28M   157.28M         0
@@ -94,9 +94,33 @@ ROWS -- 2026-12-08_161752_relist.log, board after pass 1 (live)
    13  Force Core (Ultimate                   x56   311.11K   346.32K   +35.21K    19.39M    17.42M     1.97M
    14  Force Core (Ultimate                   x89   332.33K   346.32K   +13.99K    30.82M    29.58M     1.24M
    15  Force Core (Ultimate                  x184   329.85K   346.32K   +16.46K    63.72M    60.69M     3.03M
+    balance now 6.03B
+  0.01 minute(s) are up after pass 1
+1 pass(es), 15 relisted, 13 empty, 0 skipped in 220s (14666 ms a row)
+PROFIT THIS RUN -- each sale against its row's cost: what this run bought at what it paid, stock it started with at the start-up market price; unsold lots at the price they were bought against
+  nothing has sold yet this run.
+  ------------------------------------------------------------------------------------
+  RUN CLOSED                             0   (0 realised, +0 assumed)
+  started 16:17:52, ended 16:22:15, ran for 4m 22s
+##############################################################################################
+##########  ##########  ##      ##  ##########    ########  ##      ##  ##########  ########  
+##########  ##########  ##      ##  ##########    ########  ##      ##  ##########  ########  
+##              ##      ####    ##      ##      ##          ##      ##  ##          ##      ##
+##              ##      ####    ##      ##      ##          ##      ##  ##          ##      ##
+##              ##      ##  ##  ##      ##      ##          ##      ##  ##          ##      ##
+##              ##      ##  ##  ##      ##      ##          ##      ##  ##          ##      ##
+########        ##      ##  ##  ##      ##        ######    ##########  ########    ##      ##
+########        ##      ##  ##  ##      ##        ######    ##########  ########    ##      ##
+##              ##      ##    ####      ##              ##  ##      ##  ##          ##      ##
+##              ##      ##    ####      ##              ##  ##      ##  ##          ##      ##
+##              ##      ##      ##      ##              ##  ##      ##  ##          ##      ##
+##              ##      ##      ##      ##              ##  ##      ##  ##          ##      ##
+##          ##########  ##      ##  ##########  ########    ##      ##  ##########  ########  
+##          ##########  ##      ##  ##########  ########    ##      ##  ##########  ########  
+##############################################################################################
        stock at its listed price                                                                      888.91M
-    Alz, latest balance line                                   unread
-       NET WORTH                                                                                      888.91M
+       Alz, latest balance line                                                                         6.03B
+       NET WORTH                                                                                        6.92B
 
 
 MARKET -- 2026-12-08_161752_relist.log, pass 1, log last written 16:22 Central
