@@ -9,9 +9,9 @@ CA5          0      7           0
 CA6          0     10           0
 CA7          0     15           0
 ICE         15     30          15
-FIRE        10     30          10
+FIRE        15     30          15
 TRAIN       15     30          15
-total       40    144          40
+total       45    144          45
 
 
 WORLD BOSS
@@ -43,13 +43,13 @@ Sat 2026-12-12              7.77h   24.00h  126.45M   16.27M    3.51B   3.38B   
 Sun 2026-12-13              9.40h   24.00h  349.79M   37.19M    5.15B   4.80B   8.19K    6.8%
 Mon 2026-12-14              9.60h   24.00h  360.36M   37.53M    9.77B   9.41B  17.50K    3.7%
 Tue 2026-12-15              8.31h   24.00h  356.64M   42.91M    8.11B   7.76B  17.10K    4.4%
-Wed 2026-12-16 (so far)    10.37h   22.90h  185.27M   17.87M    7.53B   7.34B  15.31K    2.5%
+Wed 2026-12-16 (so far)    10.47h   23.24h  185.27M   17.70M    7.53B   7.34B  15.31K    2.5%
 =============================================================================================
-7 DAYS                     66.82h  166.90h    1.61B   24.13M   41.08B  39.47B  80.25K    3.9%
+7 DAYS                     66.92h  167.24h    1.61B   24.09M   41.08B  39.47B  80.25K    3.9%
 incl. special row losses                          0                 0       0       0      --
 
 
-PROFIT SUMMARY -- sold since 2026-12-16 00:00 Central (as of 22:53 Central)
+PROFIT SUMMARY -- sold since 2026-12-16 00:00 Central (as of 23:14 Central)
 
 item                     profit  revenue     cost   units  bought/u   sold/u  margin
 ------------------------------------------------------------------------------------
@@ -80,10 +80,10 @@ item  profit  bought  bought/u  listed/u  held
   nothing bought for stock up yet.
 
 
-ROWS -- 2026-12-16_224847_relist.log, board after pass 1
+ROWS -- 2026-12-16_230826_relist.log, board after pass 1
                                               qty  bought/u  listed/u    margin     price  row cost    profit
     1  Epic Booster (Highest)                  x2    39.45M    39.45M        +0    78.89M    78.89M         0
-    2  Force Core (Ultimate                    x3   299.33K   299.82K      +491   899.47K   898.00K     1.47K
+    2  Force Core (Ultimate                    x3   299.33K   299.82K      +488   899.46K   898.00K     1.46K
     3  Upgrade Core (Ultimate                 x94   258.24K   349.81K   +91.57K    32.88M    24.27M     8.61M
     4  Upgrade Core (Ultimate                 x63   258.24K   349.81K   +91.57K    22.04M    16.27M     5.77M
     5  Force Gem Package                       x1   157.79M   157.79M        +0   157.79M   157.79M         0
@@ -99,14 +99,17 @@ ROWS -- 2026-12-16_224847_relist.log, board after pass 1
    15  Force Core(High                       x224   238.09K   247.78K    +9.69K    55.50M    53.33M     2.17M
    16  Force Core(High                       x200   238.82K   247.78K    +8.96K    49.56M    47.76M     1.79M
    17  Upgrade Core (Ultimate                x205   258.24K   349.81K   +91.57K    71.71M    52.94M    18.77M
-    balance now 2.75B
+   18  Chaos Core Set X 60                     x1   512.20K   519.90K    +7.70K    31.19M    30.73M   462.24K
+    balance now 2.71B
   0.01 minute(s) are up after pass 1
-1 pass(es), 17 relisted, 11 empty, 0 skipped in 247s (14520 ms a row)
+1 pass(es), 18 relisted, 10 empty, 0 skipped in 315s (17481 ms a row)
 PROFIT THIS RUN -- each sale against its row's cost: what this run bought at what it paid, stock it started with at the start-up market price; unsold lots at the price they were bought against
   nothing has sold yet this run.
+  bought this run and still unsold, taken as sold at the price each lot was bought against:
+    chaoscore                         60 core(s)      30.73M Alz paid      +462.36K
   ------------------------------------------------------------------------------------
-  RUN CLOSED                             0   (0 realised, +0 assumed)
-  started 22:48:47, ended 22:53:39, ran for 4m 51s
+  RUN CLOSED                       462.36K   (0 realised, +462.36K assumed)
+  started 23:08:27, ended 23:14:26, ran for 5m 59s
 ##############################################################################################
 ##########  ##########  ##      ##  ##########    ########  ##      ##  ##########  ########  
 ##########  ##########  ##      ##  ##########    ########  ##      ##  ##########  ########  
@@ -123,12 +126,12 @@ PROFIT THIS RUN -- each sale against its row's cost: what this run bought at wha
 ##          ##########  ##      ##  ##########  ########    ##      ##  ##########  ########  
 ##          ##########  ##      ##  ##########  ########    ##      ##  ##########  ########  
 ##############################################################################################
-       stock at its listed price                                                                      990.46M
-       Alz, latest balance line                                                                         2.75B
+       stock at its listed price                                                                        1.02B
+       Alz, latest balance line                                                                         2.71B
        NET WORTH                                                                                        3.74B
 
 
-MARKET -- 2026-12-16_224847_relist.log, pass 1, log last written 22:53 Central
+MARKET -- 2026-12-16_230826_relist.log, pass 1, log last written 23:14 Central
 
 core                     rows    buy/u   sell/u  margin  margin %  wants  short?
 -------------------------------------------------------------------------------------------------------------------
