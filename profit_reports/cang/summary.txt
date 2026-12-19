@@ -43,13 +43,13 @@ Tue 2026-12-15              8.31h   24.00h  356.64M   42.91M    8.11B   7.76B  1
 Wed 2026-12-16             10.89h   24.00h  188.47M   17.31M    7.55B   7.36B  15.38K    2.5%
 Thu 2026-12-17              9.67h   24.00h  164.56M   17.02M    6.82B   6.65B  14.27K    2.4%
 Fri 2026-12-18              8.68h   24.00h  260.34M   29.99M   13.39B  13.13B  21.24K    1.9%
-Sat 2026-12-19 (so far)     7.74h   17.80h  287.23M   37.09M   12.46B  12.17B  25.73K    2.3%
+Sat 2026-12-19 (so far)     7.82h   17.88h  287.23M   36.73M   12.46B  12.17B  25.73K    2.3%
 =============================================================================================
-7 DAYS                     64.30h  161.80h    1.97B   30.60M   63.26B  61.29B 119.42K    3.1%
+7 DAYS                     64.38h  161.88h    1.97B   30.56M   63.26B  61.29B 119.42K    3.1%
 incl. special row losses                          0                 0       0       0      --
 
 
-PROFIT SUMMARY -- sold since 2026-12-19 00:00 Central (as of 17:47 Central)
+PROFIT SUMMARY -- sold since 2026-12-19 00:00 Central (as of 17:52 Central)
 
 item                     profit  revenue     cost   units  bought/u   sold/u  margin
 ------------------------------------------------------------------------------------
@@ -81,39 +81,33 @@ item  profit  bought  bought/u  listed/u  held
   nothing bought for stock up yet.
 
 
-ROWS -- 2026-12-19_174120_relist.log, board after pass 1
+ROWS -- 2026-12-19_174755_relist.log, board after pass 1
                                               qty  bought/u  listed/u    margin     price  row cost    profit
     1  Siena's Unbinding Stone                 x1    63.00M    84.00M   +21.00M    84.00M    63.00M    21.00M
-    2  Force Gem Package                       x1   157.50M   157.83M  +333.33K   157.83M   157.50M   333.33K
-    3  Upgrade Core (Ultimate                  x2   204.00K   284.95K   +80.95K   569.91K   408.00K   161.91K
+    2  Force Gem Package                       x1   157.50M   157.50M        +0   157.50M   157.50M         0
+    3  Upgrade Core (Ultimate                  x2   204.00K   284.95K   +80.95K   569.90K   408.00K   161.90K
     4  Epic Booster (Highest)                  x4    39.37M    39.37M        +0   157.50M   157.50M         0
-    5  Chaos Core Set X 249                    x1   515.00K   520.07K    +5.07K   129.50M   128.23M     1.26M
-    6  Chaos Core Set X 216                    x1   515.00K   520.07K    +5.07K   112.33M   111.24M     1.09M
-    7  Chaos Core Set X 240                    x1   515.00K   520.07K    +5.07K   124.82M   123.60M     1.22M
-    8  Chaos Core Set X 207                    x1   515.00K   520.06K    +5.07K   107.65M   106.60M     1.05M
-    9  Chaos Core Set X 210                    x1   515.00K   520.06K    +5.07K   109.21M   108.15M     1.06M
+    5  Chaos Core Set X 249                    x1   515.00K   520.06K    +5.06K   129.50M   128.23M     1.26M
+    6  Chaos Core Set X 216                    x1   515.00K   520.06K    +5.06K   112.33M   111.24M     1.09M
+    7  Chaos Core Set X 240                    x1   515.00K   520.06K    +5.06K   124.81M   123.60M     1.21M
+    8  Chaos Core Set X 207                    x1   515.00K   520.06K    +5.06K   107.65M   106.60M     1.05M
+    9  Chaos Core Set X 210                    x1   515.00K   520.06K    +5.06K   109.21M   108.15M     1.06M
    10  Force Core(Highest                     x97   234.74K   234.74K        +0    22.77M    22.77M         0
    11  Upgrade Core (Ultimate                x139   204.00K   284.95K   +80.95K    39.61M    28.36M    11.25M
    12  Upgrade Core (Ultimate                x180   204.00K   284.95K   +80.95K    51.29M    36.72M    14.57M
    13  Force Core (Ultimate                   x11   296.67K   300.00K    +3.33K     3.30M     3.26M    36.63K
    14  Circuit Jewel (Lv. 7) X 127             x5         -   236.22K         -    30.00M         -         -
    15  Circuit Jewel (Lv. 6) X 127             x1         -    23.62K         -     3.00M         -         -
-   16  Chaos Core Set X 210                    x1   515.00K   520.06K    +5.06K   109.21M   108.15M     1.06M
-   17  Chaos Core Set                          x1   515.00K   520.06K    +5.06K   129.50M   128.23M     1.26M
+   16  Chaos Core Set X 210                    x1   515.00K   520.05K    +5.06K   109.21M   108.15M     1.06M
+   17  Chaos Core Set X 249                    x1   515.00K   520.05K    +5.06K   129.49M   128.23M     1.26M
     balance now 3.63B
   0.01 minute(s) are up after pass 1
-1 pass(es), 15 relisted, 13 empty, 0 skipped in 319s (21250 ms a row)
+1 pass(es), 17 relisted, 11 empty, 0 skipped in 228s (13409 ms a row)
 PROFIT THIS RUN -- each sale against its row's cost: what this run bought at what it paid, stock it started with at the start-up market price; unsold lots at the price they were bought against
-  item                              profit   units  margin        revenue           cost
-       Chaos Core Set X 240           1.22M     240    1.0%    124.82M                                123.60M
-       Siena's Unbinding Stone       21.00M       1   25.0%     84.00M                                 63.00M
+  nothing has sold yet this run.
   ------------------------------------------------------------------------------------
-       SOLD                          22.22M     241   10.6%    208.82M                                186.60M
-  bought this run and still unsold, taken as sold at the price each lot was bought against:
-    chaoscore                          9 core(s)       4.63M Alz paid       +45.58K
-  ------------------------------------------------------------------------------------
-  RUN CLOSED                    22.26M   (22.22M realised, +45.58K assumed)
-  started 17:41:20, ended 17:47:21, ran for 6m 1s
+  RUN CLOSED                             0   (0 realised, +0 assumed)
+  started 17:47:55, ended 17:52:26, ran for 4m 30s
 ##############################################################################################
 ##########  ##########  ##      ##  ##########    ########  ##      ##  ##########  ########  
 ##########  ##########  ##      ##  ##########    ########  ##      ##  ##########  ########  
@@ -135,7 +129,7 @@ PROFIT THIS RUN -- each sale against its row's cost: what this run bought at wha
        NET WORTH                                                                                        5.00B
 
 
-MARKET -- 2026-12-19_174120_relist.log, pass 1, log last written 17:47 Central
+MARKET -- 2026-12-19_174755_relist.log, pass 1, log last written 17:52 Central
 
 core                     rows    buy/u   sell/u  margin  margin %  wants  short?
 -------------------------------------------------------------------------------------------------------------------
