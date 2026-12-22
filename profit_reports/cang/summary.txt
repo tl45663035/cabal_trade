@@ -42,13 +42,13 @@ Fri 2026-12-18              8.68h   24.00h  260.34M   29.99M   13.39B   13.13B  
 Sat 2026-12-19              9.87h   24.00h  291.46M   29.54M   13.69B   13.40B  28.56K    2.1%
 Sun 2026-12-20              8.88h   24.00h  189.42M   21.34M    5.38B    5.19B   9.65K    3.5%
 Mon 2026-12-21              4.32h   24.00h  110.42M   25.53M    2.68B    2.57B   7.38K    4.1%
-Tue 2026-12-22 (so far)     0.38h    2.46h   20.35M   53.69M  284.84M  264.49M   2.55K    7.1%
+Tue 2026-12-22 (so far)     0.38h    2.47h   20.35M   53.13M  284.84M  264.49M   2.55K    7.1%
 ==============================================================================================
-7 DAYS                     52.69h  146.46h    1.23B   23.25M   49.80B   48.57B  99.03K    2.5%
+7 DAYS                     52.69h  146.47h    1.23B   23.25M   49.80B   48.57B  99.03K    2.5%
 incl. special row losses                          0                 0        0       0      --
 
 
-PROFIT SUMMARY -- sold since 2026-12-22 00:00 Central (as of 02:27 Central)
+PROFIT SUMMARY -- sold since 2026-12-22 00:00 Central (as of 02:28 Central)
 
 item                     profit  revenue     cost  units  bought/u   sold/u  margin
 -----------------------------------------------------------------------------------
@@ -73,31 +73,59 @@ item  profit  bought  bought/u  listed/u  held
   nothing bought for stock up yet.
 
 
-ROWS -- 2026-12-22_022244_relist_board.log, board during pass 1 at row 28, read 2026-12-22T02:27:38 (live)
+ROWS -- 2026-12-22_022244_relist.log, board after pass 1
                                               qty  bought/u  listed/u    margin     price  row cost    profit
-    1  Force Core(High                       x152   166.67K   267.22K  +100.55K   267.22K    25.33M    15.28M
+    1  Force Core(High                       x152   166.67K   267.22K  +100.55K    40.62M    25.33M    15.28M
     2  Force Gem Package                       x1   165.00M   396.00M  +231.00M   396.00M   165.00M   231.00M
-    3  Epic Booster (Highest)                  x4    41.25M    41.25M        +0    41.25M   165.00M         0
-    4  Force Core(Highest                    x124   207.20K   218.99K   +11.79K   218.99K    25.69M     1.46M
+    3  Epic Booster (Highest)                  x4    41.25M    41.25M        +0   165.00M   165.00M         0
+    4  Force Core(Highest                    x124   207.20K   218.99K   +11.79K    27.15M    25.69M     1.46M
     5  Merit Medal evaluation order X 30        x1         -   810.00K         -    24.30M         -         -
-    6  Force Core(Highest                     x50   207.20K   218.99K   +11.79K   218.99K    10.36M   589.70K
-    7  Force Core(Highest                    x183   207.20K   218.99K   +11.79K   218.99K    37.92M     2.16M
-    8  Force Core (Ultimate                  x133   274.07K   297.95K   +23.88K   297.95K    36.45M     3.18M
-    9  Force Core (Ultimate                  x102   274.07K   297.95K   +23.88K   297.95K    27.96M     2.44M
-   10  Force Core (Ultimate                   x27   274.07K   297.95K   +23.88K   297.95K     7.40M   644.71K
+    6  Force Core(Highest                     x50   207.20K   218.99K   +11.79K    10.95M    10.36M   589.70K
+    7  Force Core(Highest                    x183   207.20K   218.99K   +11.79K    40.07M    37.92M     2.16M
+    8  Force Core (Ultimate                  x133   274.07K   297.95K   +23.88K    39.63M    36.45M     3.18M
+    9  Force Core (Ultimate                  x102   274.07K   297.95K   +23.88K    30.39M    27.96M     2.44M
+   10  Force Core (Ultimate                   x27   274.07K   297.95K   +23.88K     8.04M     7.40M   644.71K
    11  Astral Bikecard - Type: Blue            x1         -    11.36M         -    11.36M         -         -
    12  Siena's Unbinding Stone                 x1    66.00M    84.00M   +18.00M    84.00M    66.00M    18.00M
-   13  Force Core(High                       x247   166.67K   267.22K  +100.55K   267.22K    41.17M    24.84M
-   14  Force Core(High                       x151   166.67K   267.22K  +100.55K   267.22K    25.17M    15.18M
-   15  Upgrade Core (Ultimate                x140   211.06K   319.00K  +107.94K   319.00K    29.55M    15.11M
-    28  (empty)                                           -          -       -              -               - <- here
-    balance now 4.14B, read 2026-12-22T02:26:56
+   13  Force Core(High                       x247   166.67K   267.22K  +100.55K    66.00M    41.17M    24.84M
+   14  Force Core(High                       x151   166.67K   267.22K  +100.55K    40.35M    25.17M    15.18M
+   15  Upgrade Core (Ultimate                x140   211.06K   319.00K  +107.94K    44.66M    29.55M    15.11M
+    balance now 4.14B
+  0.01 minute(s) are up after pass 1
+1 pass(es), 15 relisted, 13 empty, 0 skipped in 270s (18022 ms a row)
+PROFIT THIS RUN -- each sale against its row's cost: what this run bought at what it paid, stock it started with at the start-up market price; unsold lots at the price they were bought against
+  item                              profit   units  margin        revenue           cost
+       Force Core(High                7.04M      70   37.6%     18.71M                                 11.67M
+       Force Core(Highest               471.52K      40    5.4%      8.76M                              8.29M
+  ------------------------------------------------------------------------------------
+       SOLD                           7.51M     110   27.3%     27.47M                                 19.95M
+  bought this run and still unsold, taken as sold at the price each lot was bought against:
+    upgradecoreultimate              139 core(s)      29.34M Alz paid   +15.00M
+  ------------------------------------------------------------------------------------
+  RUN CLOSED                    22.51M   (7.51M realised, +15.00M assumed)
+  started 02:22:44, ended 02:27:57, ran for 5m 13s
+##############################################################################################
+##########  ##########  ##      ##  ##########    ########  ##      ##  ##########  ########  
+##########  ##########  ##      ##  ##########    ########  ##      ##  ##########  ########  
+##              ##      ####    ##      ##      ##          ##      ##  ##          ##      ##
+##              ##      ####    ##      ##      ##          ##      ##  ##          ##      ##
+##              ##      ##  ##  ##      ##      ##          ##      ##  ##          ##      ##
+##              ##      ##  ##  ##      ##      ##          ##      ##  ##          ##      ##
+########        ##      ##  ##  ##      ##        ######    ##########  ########    ##      ##
+########        ##      ##  ##  ##      ##        ######    ##########  ########    ##      ##
+##              ##      ##    ####      ##              ##  ##      ##  ##          ##      ##
+##              ##      ##    ####      ##              ##  ##      ##  ##          ##      ##
+##              ##      ##      ##      ##              ##  ##      ##  ##          ##      ##
+##              ##      ##      ##      ##              ##  ##      ##  ##          ##      ##
+##          ##########  ##      ##  ##########  ########    ##      ##  ##########  ########  
+##          ##########  ##      ##  ##########  ########    ##      ##  ##########  ########  
+##############################################################################################
        stock at its listed price                                                                        1.03B
        Alz, latest balance line                                                                         4.14B
        NET WORTH                                                                                        5.17B
 
 
-MARKET -- 2026-12-22_022244_relist.log, pass 1, log last written 02:27 Central (live)
+MARKET -- 2026-12-22_022244_relist.log, pass 1, log last written 02:27 Central
 
 core                     rows    buy/u   sell/u   margin  margin %  wants  short?
 --------------------------------------------------------------------------------------------------------------------
