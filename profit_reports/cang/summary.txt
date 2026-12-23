@@ -42,13 +42,13 @@ Sat 2026-12-19              9.87h   24.00h  291.46M   29.54M   13.69B   13.40B  
 Sun 2026-12-20              8.88h   24.00h  189.42M   21.34M    5.38B    5.19B   9.65K    3.5%
 Mon 2026-12-21              4.32h   24.00h  110.42M   25.53M    2.68B    2.57B   7.38K    4.1%
 Tue 2026-12-22              6.82h   24.00h  981.75M  144.05M    5.11B    4.13B  13.96K   19.2%
-Wed 2026-12-23 (so far)     3.87h    4.38h  210.19M   54.35M  869.72M  659.53M   1.75K   24.2%
+Wed 2026-12-23 (so far)     3.94h    4.46h  210.19M   53.34M  869.72M  659.53M   1.75K   24.2%
 ==============================================================================================
-7 DAYS                     52.10h  148.38h    2.21B   42.38M   47.94B   45.73B  96.81K    4.6%
+7 DAYS                     52.18h  148.46h    2.21B   42.32M   47.94B   45.73B  96.81K    4.6%
 incl. special row losses                          0                 0        0       0      --
 
 
-PROFIT SUMMARY -- sold since 2026-12-23 00:00 Central (as of 04:22 Central)
+PROFIT SUMMARY -- sold since 2026-12-23 00:00 Central (as of 04:27 Central)
 
 item                         profit  revenue     cost  units  bought/u   sold/u  margin
 ---------------------------------------------------------------------------------------
@@ -74,10 +74,10 @@ item  profit  bought  bought/u  listed/u  held
   nothing bought for stock up yet.
 
 
-ROWS -- 2026-12-23_041708_relist.log, board after pass 1
+ROWS -- 2026-12-23_042256_relist.log, board after pass 1
                                               qty  bought/u  listed/u    margin     price  row cost    profit
-    1  Force Core (Ultimate                   x69   247.82K   297.64K   +49.81K    20.54M    17.10M     3.44M
-    2  Astral Bikecard - Type: Blue            x3         -    10.36M         -    31.08M         -         -
+    1  Force Core (Ultimate                   x69   247.82K   297.63K   +49.81K    20.54M    17.10M     3.44M
+    2  Astral Bikecard - Type: Blue            x3         -    10.35M         -    31.05M         -         -
     3  Siena's Unbinding Stone                 x1    66.00M    84.00M   +18.00M    84.00M    66.00M    18.00M
     4  Arionell                                x1   247.50M   305.00M   +57.50M   305.00M   247.50M    57.50M
     5  Force Core(High                        x68   152.50K   270.44K  +117.94K    18.39M    10.37M     8.02M
@@ -85,24 +85,19 @@ ROWS -- 2026-12-23_041708_relist.log, board after pass 1
     7  Force Core (Ultimate                  x230   247.82K   297.63K   +49.81K    68.46M    57.00M    11.46M
     8  Force Core(Highest                    x190   190.00K   199.96K    +9.96K    37.99M    36.10M     1.89M
     9  Force Core(Highest                    x109   190.00K   199.96K    +9.96K    21.80M    20.71M     1.09M
-   10  Force Core(Highest                    x100   190.00K   199.96K    +9.96K    20.00M    19.00M   996.10K
-   11  Upgrade Core (Ultimate                 x87   183.91K   349.78K  +165.87K    30.43M    16.00M    14.43M
-   12  Upgrade Core (Ultimate                x150   190.19K   349.78K  +159.59K    52.47M    28.53M    23.94M
-   13  Force Core(High                       x250   158.58K   270.44K  +111.86K    67.61M    39.65M    27.96M
-   14  Force Core(High                        x26   158.58K   270.44K  +111.86K     7.03M     4.12M     2.91M
+   10  Force Core(Highest                    x100   190.00K   199.96K    +9.96K    20.00M    19.00M   995.80K
+   11  Upgrade Core (Ultimate                 x87   183.91K   339.78K  +155.87K    29.56M    16.00M    13.56M
+   12  Upgrade Core (Ultimate                x150   190.19K   339.78K  +149.59K    50.97M    28.53M    22.44M
+   13  Force Core(High                       x250   158.58K   270.44K  +111.85K    67.61M    39.65M    27.96M
+   14  Force Core(High                        x26   158.58K   270.44K  +111.85K     7.03M     4.12M     2.91M
     balance now 2.58B
   0.01 minute(s) are up after pass 1
-1 pass(es), 14 relisted, 14 empty, 0 skipped in 291s (20753 ms a row)
+1 pass(es), 14 relisted, 14 empty, 0 skipped in 220s (15694 ms a row)
 PROFIT THIS RUN -- each sale against its row's cost: what this run bought at what it paid, stock it started with at the start-up market price; unsold lots at the price they were bought against
-  item                              profit   units  margin        revenue           cost
-       Force Core(High                7.08M      60   43.6%     16.23M                                  9.15M
+  nothing has sold yet this run.
   ------------------------------------------------------------------------------------
-       SOLD                           7.08M      60   43.6%     16.23M                                  9.15M
-  bought this run and still unsold, taken as sold at the price each lot was bought against:
-    forcecorehigh                    216 core(s)      34.50M Alz paid   +23.92M
-  ------------------------------------------------------------------------------------
-  RUN CLOSED                    31.00M   (7.08M realised, +23.92M assumed)
-  started 04:17:08, ended 04:22:42, ran for 5m 33s
+  RUN CLOSED                             0   (0 realised, +0 assumed)
+  started 04:22:57, ended 04:27:20, ran for 4m 23s
 ##############################################################################################
 ##########  ##########  ##      ##  ##########    ########  ##      ##  ##########  ########  
 ##########  ##########  ##      ##  ##########    ########  ##      ##  ##########  ########  
@@ -119,17 +114,17 @@ PROFIT THIS RUN -- each sale against its row's cost: what this run bought at wha
 ##          ##########  ##      ##  ##########  ########    ##      ##  ##########  ########  
 ##          ##########  ##      ##  ##########  ########    ##      ##  ##########  ########  
 ##############################################################################################
-       stock at its listed price                                                                      822.23M
+       stock at its listed price                                                                      819.83M
        Alz, latest balance line                                                                         2.58B
        NET WORTH                                                                                        3.40B
 
 
-MARKET -- 2026-12-23_041708_relist.log, pass 1, log last written 04:22 Central
+MARKET -- 2026-12-23_042256_relist.log, pass 1, log last written 04:27 Central
 
 core                     rows    buy/u   sell/u    margin  margin %  wants  short?
 ---------------------------------------------------------------------------------------------------------------------
 Force Core(Highest)         3        -        -         -         -      -  holds the most it can want, 3; not priced
 Chaos Core                  0  680.00K  556.11K  -123.89K    -22.3%      0
 Force Core (Ultimate)       3        -        -         -         -      -  holds the most it can want, 3; not priced
-Force Core(High)            2  154.54K  270.44K   115.90K     42.9%      3  YES
+Force Core(High)            3        -        -         -         -      -  holds the most it can want, 3; not priced
 Upgrade Core (Ultimate)     2  190.19K  190.19K         0      0.0%      0
